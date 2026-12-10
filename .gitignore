@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+.kotlin/
+.cxx/
+__pycache__/
+*.pyc
+venv/
+.env
+gradle/gradle-daemon-jvm.properties.bak
